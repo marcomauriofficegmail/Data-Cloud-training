@@ -12,3 +12,9 @@ Di seguito i passaggi che dovrai completare per passare allo step successivo:
   3) Utilizzando il file "Ecommerce_Data.xlsx" caricare i record in data cloud utilizzando questa logica:
      1a) Utilizzare le Streaming API per tutte le entità che hanno meno di 200 record da inserire
      2a) Utilizzare le Bulk API per tutte le entità che hanno più di 200 record da inserire
+
+Parte 2) L'Attacco dei DMO
+In questa seconda parte ti occuperai di creare e mappare i DLO creati con i Data Stream in DMO. Essendo un progetto di E-Commerce ed essendo un unico sistema la fonte dei tuoi dati, potrebbe andare bene progettare un mapping 1 ad 1 con tra DLO e DMO; utilizzando i DMO standard dove possibile (esempio Indirizzo --> address) e creandone di nuovi quando non vi è corrispondenza.
+Di seguito gli step da eseguire in questa parte:
+  1) Creazione DMO Custom dove necessari
+  2) Mapping DLO in DMO
