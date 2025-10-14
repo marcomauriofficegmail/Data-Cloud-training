@@ -5,7 +5,8 @@ Il nome dei branch ovviamente richiama una famosa Saga Cinematografica, spero no
 
 Parte 1) Il Data Stream Fantasma
 In questa prima parte ti occuperai dell'ingestion dei dati. Dovrai configurare dei Data Stream per la corretta ingestion dei dati ed importare il file di esempio che viene fornito in questo branch, utilizzando diversi metodi di ingestion api.
-Nel caso in cui trovassi problemi con le informazioni presenti nei file excel presenti in questo branch, sentiti libero di sistemarle al meglio per completare i passaggi successivi
+Nel caso in cui trovassi problemi con le informazioni presenti nei file excel presenti in questo branch, sentiti libero di sistemarle al meglio per completare i passaggi successivi.
+
 Di seguito i passaggi che dovrai completare per passare allo step successivo:
   1) Creazione del file Open Api Yaml per configurare correttamente i Data Stream, basandosi sul file excel che trovi nella cartella "1-file-il-datastream-fantasma" denominato "Ecommerce_DataModel_POC.xlsx".
   2) Creazione dell'ingestion API nel setup di Data Cloud e creazione dei relativi Data Stream
@@ -15,17 +16,21 @@ Di seguito i passaggi che dovrai completare per passare allo step successivo:
 
 Parte 2) L'Attacco dei DMO
 In questa seconda parte ti occuperai di creare e mappare i DLO creati con i Data Stream in DMO. Essendo un progetto di E-Commerce ed essendo un unico sistema la fonte dei tuoi dati, potrebbe andare bene progettare un mapping 1 ad 1 con tra DLO e DMO; utilizzando i DMO standard dove possibile (esempio Indirizzo --> address) e creandone di nuovi quando non vi è corrispondenza.
+
 Di seguito gli step da eseguire in questa parte:
   1) Creazione DMO Custom dove necessari
   2) Mapping DLO in DMO
 
 Parte 3) la vendetta degli insight
-In questa terza parte, ti occuperai di creare delle metriche per evidenziare alcune informazioni sui dati inseriti in ingestion. In questa terza parte creerai sia dei custom insight che dei segmenti, di seguito il dettaglio dei custom insight da creare:
+In questa terza parte, ti occuperai di creare delle metriche per evidenziare alcune informazioni sui dati inseriti in ingestion.
+
+In questa terza parte creerai sia dei custom insight che dei segmenti, di seguito il dettaglio dei custom insight da creare:
   1) Numero medio di acquisti per cliente --> da salvare poi come campo su Individual
   2) Valore medio dell’ordine (AOV – Average Order Value) --> da salvare poi come campo su Individual
   3) Tasso di clienti attivi negli ultimi 30 giorni
   4) Top 10 categorie per ricavi
-  5) Customer Value Tier: (Definire "Bronze", "Silver", "Gold") basato su numero di acquisti e spesa (Bronze: numero di acquisti < 5 & spesa almeno 200 $, Silver: numero di acquisti > 5 < 10 & spesa almeno 400 $, Gold numero di acquisti > 10 & spesa > 600$). Gli utenti che non rientrano in queste categorie sono "Wood". --> da salvare poi come campo su Individual
+  5) Customer Value Tier: (Definire "Bronze", "Silver", "Gold") basato su numero di acquisti e spesa (Bronze: numero di acquisti < 5 & spesa almeno 200 Euro, Silver: numero di acquisti compreso tra 5 e 10 & spesa almeno 400 Euro, Gold numero di acquisti > 10 & spesa > 600Euro). Gli utenti che non rientrano in queste categorie sono "Wood". --> da salvare poi come campo su Individual
+
 Qui invece i Segmenti che dovrai creare:
   1) Clienti con più di 3 ordini
   2) Clienti che non acquistano da oltre 90 giorni
