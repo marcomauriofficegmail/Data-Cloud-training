@@ -49,3 +49,12 @@ Di seguito i passaggi che dovrai completare per passare allo step successivo:
   1) Creazione del file Open Api Yaml per configurare correttamente i Data Stream, basandosi sul file excel che trovi nella cartella "4-file-un-nuovo-datastream" denominato "CustomerService_DataModel.xlsx".
   2) Creazione dell'ingestion API nel setup di Data Cloud e creazione dei relativi Data Stream
   3) Utilizzando il file "CustomerService_Data.xlsx" caricare i record in data cloud utilizzando il metodo preferito.
+
+**Parte 5) Le matching rules colpiscono ancora**
+
+In questa quinta parte, dovrai mappare i DLO creati nella parte precedente sui DMO in Data Cloud. Presta attenzione in quanto i customer che hai importato sono un subset dei customer importati nella parte 1, tuttavia presentano alcuni errori di TYPO nei campi email, firstname, lastname. Valuta se gli agenti (utenti di backoffice che rispondono ai case) conviene mantenerli come un DMO a parte oppure se conviene unificarli ad Individual, creando un campo apposito per differenziarli dai customer che effettuano ordini. Infine, valuta, come fatto per la parte 1, quali DMO standard utilizzare e quali DMO conviene creare nuovi.
+
+Di seguito i passaggi he dovrai completare per passare allo step successivo:
+  1) Creazione Mapping da DLO a DMO, utilizzando dove possibile DMO standard e dove invece necessario creare nuovi DMO con nuovi campi.
+  2) Creazione Matching/reconciliation Rules per individual, andando a verificare gli errori di typo presenti nei campi email, firstname e lastname e riconciliando i dati in Individual.
+  3) [se lo ritieni necessario] Creazione di campi ad hoc su Individual per andare ad unificare Agenti e Customer, pur consentendo di filtrarli facilmente.
