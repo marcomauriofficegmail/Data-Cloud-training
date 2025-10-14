@@ -18,3 +18,17 @@ In questa seconda parte ti occuperai di creare e mappare i DLO creati con i Data
 Di seguito gli step da eseguire in questa parte:
   1) Creazione DMO Custom dove necessari
   2) Mapping DLO in DMO
+
+Parte 3) la vendetta degli insight
+In questa terza parte, ti occuperai di creare delle metriche per evidenziare alcune informazioni sui dati inseriti in ingestion. In questa terza parte creerai sia dei custom insight che dei segmenti, di seguito il dettaglio dei custom insight da creare:
+  1) Numero medio di acquisti per cliente --> da salvare poi come campo su Individual
+  2) Valore medio dell’ordine (AOV – Average Order Value) --> da salvare poi come campo su Individual
+  3) Tasso di clienti attivi negli ultimi 30 giorni
+  4) Top 10 categorie per ricavi
+  5) Customer Value Tier: (Definire "Bronze", "Silver", "Gold") basato su numero di acquisti e spesa (Bronze: numero di acquisti < 5 & spesa almeno 200 $, Silver: numero di acquisti > 5 < 10 & spesa almeno 400 $, Gold numero di acquisti > 10 & spesa > 600$). Gli utenti che non rientrano in queste categorie sono "Wood". --> da salvare poi come campo su Individual
+Qui invece i Segmenti che dovrai creare:
+  1) Clienti con più di 3 ordini
+  2) Clienti che non acquistano da oltre 90 giorni
+  3) Tutti i clienti che hanno almeno 2 ordini nella categoria "Education"
+  4) Nuovi clienti che hanno ordinato negli ultimi 30 giorni
+  5) Tutti i clienti che hanno almeno 1 ordine in stato cancellato
